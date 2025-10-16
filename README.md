@@ -1,4 +1,4 @@
-# 🩺 CHD Risk Predictor
+#  CHD Risk Predictor
 
 This project predicts the 10-year risk of Coronary Heart Disease (CHD) using the Framingham Heart Study dataset.  
 It uses a **Random Forest Classifier** and is deployed with **Streamlit**.
